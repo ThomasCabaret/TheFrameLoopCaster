@@ -1,0 +1,8 @@
+Frame Loop Caster source in this pack is provided for the user's personal use.
+
+The Gradle build depends on the FFmpegKit min-GPL fat AAR (`dev.ffmpegkit-maintained:ffmpeg-kit-min-gpl:8.1.7`), which includes GPL-licensed components including x264. If you redistribute compiled APKs, review and comply with the applicable GPL/LGPL obligations for FFmpegKit, FFmpeg and x264.
+
+Maintained FFmpegKit fork: https://github.com/ffmpegkit-maintained/ffmpeg-kit
+Original FFmpegKit (retired): https://github.com/arthenica/ffmpeg-kit
+FFmpeg: https://ffmpeg.org/
+x264: https://www.videolan.org/developers/x264.html

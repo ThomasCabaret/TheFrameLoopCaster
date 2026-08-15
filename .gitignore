@@ -1,0 +1,44 @@
+# Gradle and Android build outputs
+.gradle/
+**/build/
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Downloaded bootstrap tools and distributable binaries
+.tools/
+dist/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Machine-local Android configuration
+local.properties
+
+# IDE and editor state
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# Signing material and environment secrets
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
